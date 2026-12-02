@@ -1,0 +1,544 @@
+{
+  "name": "Latvia",
+  "slug": "latvia",
+  "iso2": "LV",
+  "accent": "#9E3039",
+  "capital": "Riga",
+  "officialName": "Republic of Latvia",
+  "tagline": "Riga cabinet desks for the NHS, latvija.lv, and the State Revenue Service",
+  "population": "≈1.8 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "Latvian"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "National Health Service steps written for the Ministry of Health",
+    "VID tax filings pointed at the Ministry of Finance",
+    "Municipality routing for Riga, Kurzeme, Vidzeme, Latgale, and Zemgale"
+  ],
+  "priorityServices": [
+    "health",
+    "education-science",
+    "welfare",
+    "finance",
+    "interior",
+    "transport"
+  ],
+  "nationalFocus": "Keeping National Health Service, State Revenue Service, and school files on the Riga ministry that owns them.",
+  "geo": {
+    "levels": [
+      "Planning region",
+      "Municipality",
+      "Town or parish"
+    ],
+    "regions": [
+      {
+        "name": "Riga",
+        "districts": [
+          {
+            "name": "Riga City",
+            "areas": [
+              "Centrs",
+              "Āgenskalns",
+              "Purvciems"
+            ]
+          },
+          {
+            "name": "Mārupe",
+            "areas": [
+              "Mārupe",
+              "Tīraine",
+              "Jaunmārupe"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kurzeme",
+        "districts": [
+          {
+            "name": "Liepāja",
+            "areas": [
+              "Vecliepāja",
+              "Karosta",
+              "Ezerkrasts"
+            ]
+          },
+          {
+            "name": "Ventspils",
+            "areas": [
+              "Centrs",
+              "Pārventa",
+              "Ostas"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vidzeme",
+        "districts": [
+          {
+            "name": "Valmiera",
+            "areas": [
+              "Centrs",
+              "Burkānciems",
+              "Kocēni"
+            ]
+          },
+          {
+            "name": "Cēsis",
+            "areas": [
+              "Cēsis",
+              "Priekuļi",
+              "Līgatne"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Latgale",
+        "districts": [
+          {
+            "name": "Daugavpils",
+            "areas": [
+              "Centrs",
+              "Jaunbūve",
+              "Ķīmija"
+            ]
+          },
+          {
+            "name": "Rēzekne",
+            "areas": [
+              "Centrs",
+              "Vipinga",
+              "Grebņeva road"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Zemgale",
+        "districts": [
+          {
+            "name": "Jelgava",
+            "areas": [
+              "Centrs",
+              "RAF",
+              "Pārlielupe"
+            ]
+          },
+          {
+            "name": "Bauska",
+            "areas": [
+              "Bauska",
+              "Iecava",
+              "Rundāle"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. The Saeima elects the president, and the prime minister forms a cabinet responsible to the Saeima.",
+  "executive": "Prime Minister Andris Kulbergs leads the government. President Edgars Rinkēvičs is head of state. The cabinet includes ministers for health, education and science, finance, welfare, interior, and transport. Verified 2 December 2026.",
+  "repoDescription": "Latvia citizen desk for Prime Minister Andris Kulbergs' cabinet, the National Health Service, and the State Revenue Service in Riga.",
+  "sources": [
+    "https://www.mk.gov.lv/",
+    "https://en.wikipedia.org/wiki/Government_of_Latvia"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "Stethoscope",
+      "description": "The Ministry of Health funds the National Health Service, which pays providers for the state-funded care basket.",
+      "services": [
+        {
+          "name": "Family doctor registration",
+          "description": "A resident registers with a family doctor inside the National Health Service Residents of Latvia file this with Ministry of Health."
+        },
+        {
+          "name": "E-health referral",
+          "description": "A family doctor issues an e-health referral to a specialist Residents of Latvia file this with Ministry of Health."
+        },
+        {
+          "name": "State-funded queue status",
+          "description": "A patient asks where they stand in a state-funded care queue Residents of Latvia file this with Ministry of Health."
+        }
+      ],
+      "commonIssues": [
+        "In Latvia, which counter accepts Family doctor registration when the applicant lives outside the main city",
+        "A E-health referral file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on State-funded queue status after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Family doctor registration packet, matching the civil identity record.",
+        "Scan E-health referral supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Family doctor registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A resident registers with a family doctor inside the National Health Service Residents of Latvia file this with Ministry of Health."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Family doctor registration form must match the identity document Latvia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Family doctor registration at Ministry of Health and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education-science",
+      "name": "Ministry of Education and Science",
+      "icon": "GraduationCap",
+      "description": "Education and Science runs general education, vocational schools, and higher-education policy.",
+      "services": [
+        {
+          "name": "School enrollment in a municipal school",
+          "description": "Parents enroll a child in a municipal school Residents of Latvia file this with Ministry of Education and Science."
+        },
+        {
+          "name": "Centralizētais eksāmens result",
+          "description": "A pupil requests a central examination result Residents of Latvia file this with Ministry of Education and Science."
+        },
+        {
+          "name": "Student scholarship from the state fund",
+          "description": "A student asks about a state study scholarship Residents of Latvia file this with Ministry of Education and Science."
+        }
+      ],
+      "commonIssues": [
+        "In Latvia, which counter accepts School enrollment in a municipal school when the applicant lives outside the main city",
+        "A Centralizētais eksāmens result file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Student scholarship from the state fund after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the School enrollment in a municipal school packet, matching the civil identity record.",
+        "Scan Centralizētais eksāmens result supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "School enrollment in a municipal school",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents enroll a child in a municipal school Residents of Latvia file this with Ministry of Education and Science."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the School enrollment in a municipal school form must match the identity document Latvia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge School enrollment in a municipal school at Ministry of Education and Science and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "welfare",
+      "name": "Ministry of Welfare",
+      "icon": "HandHeart",
+      "description": "The Ministry of Welfare sets social insurance benefits paid by the State Social Insurance Agency.",
+      "services": [
+        {
+          "name": "Unemployment benefit",
+          "description": "A person claims unemployment benefit after registering as a job seeker Residents of Latvia file this with Ministry of Welfare."
+        },
+        {
+          "name": "Old-age pension",
+          "description": "An insured person applies for the old-age pension Residents of Latvia file this with Ministry of Welfare."
+        },
+        {
+          "name": "Sickness benefit",
+          "description": "An employee claims the sickness benefit tied to a medical certificate Residents of Latvia file this with Ministry of Welfare."
+        }
+      ],
+      "commonIssues": [
+        "In Latvia, which counter accepts Unemployment benefit when the applicant lives outside the main city",
+        "A Old-age pension file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Sickness benefit after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Unemployment benefit packet, matching the civil identity record.",
+        "Scan Old-age pension supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Unemployment benefit",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person claims unemployment benefit after registering as a job seeker Residents of Latvia file this with Ministry of Welfare."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Unemployment benefit form must match the identity document Latvia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Unemployment benefit at Ministry of Welfare and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "The Ministry of Finance supervises the State Revenue Service, VID, which collects income tax and VAT.",
+      "services": [
+        {
+          "name": "EDS income declaration",
+          "description": "A resident files the annual income declaration in the VID electronic system Residents of Latvia file this with Ministry of Finance."
+        },
+        {
+          "name": "VID VAT payer registration",
+          "description": "A business registers as a VAT payer with the State Revenue Service when the threshold is crossed Residents of Latvia file this with Ministry of Finance."
+        },
+        {
+          "name": "Tax debt certificate",
+          "description": "A taxpayer requests a certificate of tax debt or its absence Residents of Latvia file this with Ministry of Finance."
+        }
+      ],
+      "commonIssues": [
+        "In Latvia, which counter accepts EDS income declaration when the applicant lives outside the main city",
+        "A VID VAT payer registration file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Tax debt certificate after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the EDS income declaration packet, matching the civil identity record.",
+        "Scan VID VAT payer registration supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "EDS income declaration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A resident files the annual income declaration in the VID electronic system Residents of Latvia file this with Ministry of Finance."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the EDS income declaration form must match the identity document Latvia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge EDS income declaration at Ministry of Finance and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of the Interior",
+      "icon": "Shield",
+      "description": "The Ministry of the Interior covers the Office of Citizenship and Migration Affairs and the State Police.",
+      "services": [
+        {
+          "name": "ID card at PMLP",
+          "description": "Residents apply for an identity card at the Office of Citizenship and Migration Affairs Residents of Latvia file this with Ministry of the Interior."
+        },
+        {
+          "name": "Passport at PMLP",
+          "description": "Citizens apply for a passport at the same office Residents of Latvia file this with Ministry of the Interior."
+        },
+        {
+          "name": "Residence permit file",
+          "description": "A foreign resident files a residence-permit application Residents of Latvia file this with Ministry of the Interior."
+        }
+      ],
+      "commonIssues": [
+        "In Latvia, which counter accepts ID card at PMLP when the applicant lives outside the main city",
+        "A Passport at PMLP file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Residence permit file after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the ID card at PMLP packet, matching the civil identity record.",
+        "Scan Passport at PMLP supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "ID card at PMLP",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Residents apply for an identity card at the Office of Citizenship and Migration Affairs Residents of Latvia file this with Ministry of the Interior."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the ID card at PMLP form must match the identity document Latvia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge ID card at PMLP at Ministry of the Interior and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transport",
+      "name": "Ministry of Transport",
+      "icon": "Bus",
+      "description": "The Ministry of Transport supervises the Road Traffic Safety Directorate, CSDD Residents of Latvia use Ministry of Transport for this work.",
+      "services": [
+        {
+          "name": "CSDD driving licence",
+          "description": "Drivers renew a licence at the Road Traffic Safety Directorate Residents of Latvia file this with Ministry of Transport."
+        },
+        {
+          "name": "Vehicle registration at CSDD",
+          "description": "Owners register a vehicle or a change of keeper Residents of Latvia file this with Ministry of Transport."
+        },
+        {
+          "name": "Technical inspection",
+          "description": "Owners book the periodic technical inspection Residents of Latvia file this with Ministry of Transport."
+        }
+      ],
+      "commonIssues": [
+        "In Latvia, which counter accepts CSDD driving licence when the applicant lives outside the main city",
+        "A Vehicle registration at CSDD file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Technical inspection after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the CSDD driving licence packet, matching the civil identity record.",
+        "Scan Vehicle registration at CSDD supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "CSDD driving licence",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Drivers renew a licence at the Road Traffic Safety Directorate Residents of Latvia file this with Ministry of Transport."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the CSDD driving licence form must match the identity document Latvia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge CSDD driving licence at Ministry of Transport and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture",
+      "icon": "Wheat",
+      "description": "The Ministry of Agriculture runs rural support and the Food and Veterinary Service.",
+      "services": [
+        {
+          "name": "Rural support application",
+          "description": "A farm applies for a rural support payment Residents of Latvia file this with Ministry of Agriculture."
+        },
+        {
+          "name": "Animal registration",
+          "description": "A keeper registers livestock movements Residents of Latvia file this with Ministry of Agriculture."
+        },
+        {
+          "name": "Food business recognition",
+          "description": "A producer asks the Food and Veterinary Service about recognition Residents of Latvia file this with Ministry of Agriculture."
+        }
+      ],
+      "commonIssues": [
+        "In Latvia, which counter accepts Rural support application when the applicant lives outside the main city",
+        "A Animal registration file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Food business recognition after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Rural support application packet, matching the civil identity record.",
+        "Scan Animal registration supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Rural support application",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A farm applies for a rural support payment Residents of Latvia file this with Ministry of Agriculture."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Rural support application form must match the identity document Latvia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Rural support application at Ministry of Agriculture and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "climate-energy",
+      "name": "Ministry of Climate and Energy",
+      "icon": "Zap",
+      "description": "Climate and Energy sets electricity and climate policy for households and firms.",
+      "services": [
+        {
+          "name": "Electricity supplier switch",
+          "description": "A household checks the rule for switching an electricity supplier Residents of Latvia file this with Ministry of Climate and Energy."
+        },
+        {
+          "name": "Energy community query",
+          "description": "A building asks how an energy community is registered Residents of Latvia file this with Ministry of Climate and Energy."
+        },
+        {
+          "name": "Climate grant notice",
+          "description": "A household reads a published grant notice before applying Residents of Latvia file this with Ministry of Climate and Energy."
+        }
+      ],
+      "commonIssues": [
+        "In Latvia, which counter accepts Electricity supplier switch when the applicant lives outside the main city",
+        "A Energy community query file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Climate grant notice after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Electricity supplier switch packet, matching the civil identity record.",
+        "Scan Energy community query supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Electricity supplier switch",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A household checks the rule for switching an electricity supplier Residents of Latvia file this with Ministry of Climate and Energy."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Electricity supplier switch form must match the identity document Latvia already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Electricity supplier switch at Ministry of Climate and Energy and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
